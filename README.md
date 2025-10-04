@@ -1,2 +1,1 @@
-# Simulating-Soil-Phosphorus-Fractionations-and-Uptake
-This model simulates:  The dynamics of soil phosphorus pools (solution, exchangeable, precipitated)  Daily and cumulative plant uptake (in kg P ha⁻¹)  How salinity (ECe) reduces uptake and alters P chemistry  It’s a simplified but mechanistically informed version of the Barber–Cushman model — adapted for R, daily time steps, and salinity response.
+
